@@ -1,0 +1,4 @@
+escalation:
+  threshold: 50
+  client: Client A
+  environment: production
